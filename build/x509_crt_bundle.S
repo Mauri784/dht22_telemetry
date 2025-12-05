@@ -1,4 +1,4 @@
-/* * Data converted from C:/Users/user/Documents/9no Cuatrimestre/APP/theend/dht22_telemetry/build/esp-idf/mbedtls/x509_crt_bundle
+/* * Data converted from C:/esp/dht22_telemetry/build/esp-idf/mbedtls/x509_crt_bundle
  */
 .data
 #if !defined (__APPLE__) && !defined (__linux__)

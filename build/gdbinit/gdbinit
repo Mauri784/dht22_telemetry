@@ -1,2 +1,2 @@
-source C:/Users/user/Documents/9no Cuatrimestre/APP/theend/dht22_telemetry/build/gdbinit/symbols
-source C:/Users/user/Documents/9no Cuatrimestre/APP/theend/dht22_telemetry/build/gdbinit/connect
+source C:/esp/dht22_telemetry/build/gdbinit/symbols
+source C:/esp/dht22_telemetry/build/gdbinit/connect
